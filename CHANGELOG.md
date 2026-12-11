@@ -17,6 +17,7 @@
 
 ### 新增
 
+- 挂 `data/library`、`data/archive`、`data/history` 三个资产子模块（`quanttide-library/archive/history-of-interaction-design`）
 - 挂 `docs/tutorial` 子模块——交互设计教程仓（`quanttide-tutorial-of-interaction-design`），README 补登 `data/report` 行
 - 注册子模块：`apps/qtcloud-design`、`packages/quanttide-design-toolkit`、`examples/default`
 - 注册子模块：`data/context`、`data/journal`、`data/intention`

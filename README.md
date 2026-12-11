@@ -29,6 +29,9 @@
 - `data/roadmap` — 交互设计路线图
 - `data/brochure` — 交互设计宣传册
 - `data/report` — 交互设计报告
+- `data/library` — 交互设计参考
+- `data/archive` — 交互设计归档
+- `data/history` — 交互设计历史
 - `docs/tutorial` — 交互设计教程
 
 ## 许可
