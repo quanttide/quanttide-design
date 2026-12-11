@@ -17,6 +17,8 @@
 
 ### 新增
 
+- `docs/essay/intro/defensive-design.md`：工作论文《防御性设计》——展示而非告知判据、原始设计犯错实况、两层成因与页面取舍（由工作对话整理）
+
 - 挂 `data/library`、`data/archive`、`data/history` 三个资产子模块（`quanttide-library/archive/history-of-interaction-design`）
 - 挂 `docs/tutorial` 子模块——交互设计教程仓（`quanttide-tutorial-of-interaction-design`），README 补登 `data/report` 行
 - 注册子模块：`apps/qtcloud-design`、`packages/quanttide-design-toolkit`、`examples/default`
