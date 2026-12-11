@@ -28,6 +28,8 @@
 - `data/insight` — 交互设计洞察
 - `data/roadmap` — 交互设计路线图
 - `data/brochure` — 交互设计宣传册
+- `data/report` — 交互设计报告
+- `docs/tutorial` — 交互设计教程
 
 ## 许可
 
