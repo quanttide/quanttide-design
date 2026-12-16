@@ -43,3 +43,6 @@
 [submodule "data/history"]
 	path = data/history
 	url = https://github.com/quanttide/quanttide-history-of-interaction-design.git
+[submodule "apps/qtstore"]
+	path = apps/qtstore
+	url = https://github.com/quanttide/qtstore.git
